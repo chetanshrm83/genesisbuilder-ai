@@ -115,23 +115,7 @@ Visit `http://localhost:3000`.
 - Add webhook handling for subscription cancellation and payment failure.
 - Add audit logging for admin endpoints.
 - Add API rate limiting and abuse controls.
-<<<<<<< codex/build-launchpilot-ai-saas-product
-=======
-GenesisBuilder AI helps users generate profitable startup ideas using artificial intelligence.
 
-Features:
-- AI business idea generator
-- startup launch plan generator
-- dashboard to save ideas
-- subscription plans
+## ProfitPilot CRM Direction
 
-Tech Stack:
-- Next.js
-- OpenAI API
-- Supabase
-- Stripe
-- TailwindCSS
-
-Deployment:
-Deploy easily on Vercel.
->>>>>>> main
+This branch adds the foundation for a dropshipping financial CRM: a ProfitPilot dashboard, normalized Supabase schema, INR reporting helpers, business setup fields, and demo financial data that is explicitly marked as demo data.

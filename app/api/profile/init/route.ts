@@ -7,9 +7,8 @@ export async function POST(request: Request) {
   if (!user) return NextResponse.json({ error: "Unauthorized" }, { status: 401 });
 
   const supabase = createServiceClient();
-  const { error } = await supabase.from("profiles").upsert({ id: user.id, email: user.email, plan: "free" });
   const { error } = await supabase.from("profiles").upsert(
-    { id: user.id, email: user.email },
+    { id: user.id, email: user.email, plan: "free" },
     { onConflict: "id", ignoreDuplicates: false }
   );
 
